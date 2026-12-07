@@ -59,4 +59,6 @@ and developed an interactive Power BI dashboard.
 \- Sales by State
 
 \- Sales by Order Status
+![Retail Sales Dashboard](dashboard.png)
+
 
